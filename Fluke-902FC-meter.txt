@@ -1,0 +1,77 @@
+FLUKE-902FC-METER SIMULATOR – COMPANION GUIDE
+==============================================
+Sources: Fluke 902 FC HVAC True-rms Clamp Meter Users Manual (PN 4748982, Rev.1, 12/18);
+Sparky Channel video "Fluke 902 FC HVAC Clamp Meter with Review by Expert Sean and Demo by Bill" (https://youtu.be/DWNocptGaSc).
+Open index.html in any modern browser (keep this .txt in the same folder). Training use only.
+
+1. QUICK START
+- Click "I understand" on the safety screen.
+- Turn the rotary dial clockwise from OFF (drag the knob, click a label, use the Dial buttons, mouse wheel or Left/Right arrow keys).
+  The dial stops at OFF (fully counter-clockwise) and at A~ (fully clockwise); it never wraps.
+- Dial order OFF > V > Ohm/continuity > uA > Temp > Capacitance > A~.
+- Use "Select features" drop-down: tick Voltage, Resistance, Continuity, uA, Temperature, Capacitance, AC current, HOLD, MIN MAX, Backlight, Fluke Connect.
+  Reading lines appear (voltage and current as L1/A, L2/B, L3/C). Type the value the meter should see in each box.
+- Insert meter leads (red + black appear in the jacks) for V, ohms, continuity, uA, capacitance.
+- Insert temp probe (K-type) for temperature. Leads and probe share the same jacks.
+- For amps: dial to A~, REMOVE leads, press Clamp wire L1/A (jaws open, wire enters, jaws close). Press Record. Remove wire. Repeat for L2/B and L3/C.
+- Export JSON / Import JSON / Export Excel (.xls) keep your simulation report. Sound can be muted from the header.
+
+2. BUTTONS (per manual)
+- HOLD: freezes display, beeps every 4 s. Press again to exit. During MIN MAX it pauses/resumes recording.
+- MIN MAX: enter MAX; press to step MIN, then present reading; hold 2 s to exit and erase. Beeps on a new high/low. Auto Off disabled.
+- Backlight (sun): toggles; turns off automatically after 2 minutes.
+- Blue AC/DC button: toggles AC/DC in voltage, degC/degF in temperature.
+- Fluke Connect: click the "902 FC" badge or tick it in the drop-down to show the Bluetooth icon.
+- Auto Off after 20 minutes (turn dial to OFF and back on). Holding HOLD while turning the meter on disables Auto Off.
+
+3. SPECIFICATIONS (manual)
+DC V 600 V 0.1 V 1.0%+-5 | AC V 600 V 0.1 V 1.5%+-5 (45-400 Hz) | AC A 600 A 0.1 A 2.0%+-5 (45-65 Hz)
+DC uA 200 uA 0.1 uA 1.0%+-5 | Ohms 600/6000/60k 1.0%+-5 | Continuity <30 ohm | Temp -40 to 400 C 1.0%+-8
+Capacitance 100/1000 uF 1.0%+-4 | CAT III 600 V / CAT IV 300 V | 4000 counts | 2 AA batteries.
+
+4. LESSONS
+L1 Meet the meter: jaws, tactile barrier, dial, buttons, terminals.
+L2 Voltage: red lead in V-ohm jack to hot (L1/A, L2/B, L3/C); black in COM to reference. >30 V shows the high-voltage symbol.
+L3 Resistance/continuity: de-energize first; <30 ohm beeps; OL = open circuit.
+L4 Flame rod uA: unit off, break wire, meter in series with alligator clips, unit on, compare with appliance documentation.
+L5 Temperature: plug K-type probe with correct polarity; meter and plug at same temperature for accuracy.
+L6 Capacitance: de-energize and discharge; diSC = still discharging.
+L7 AC current: leads out, ONE wire centered below the line, behind the tactile barrier; check each leg L1/A, L2/B, L3/C.
+   Video: ~14.1 A demo; closed clamp reads a bit more accurately than open jaw. x10 line splitter: divide reading by 10.
+L8 HOLD, MIN MAX, backlight, Auto Off, Fluke Connect (Bluetooth ~9 to 90 ft per video).
+
+5. LEAD COLOURS
+RED = positive/hot/input (V ohm uA TEMP jack). BLACK = common/negative/reference (COM jack). Consistent colours keep polarity readable,
+prevent wrong-jack mistakes and help others trace your work.
+
+6. TROUBLESHOOTING
+- Blank display: dial at OFF / Auto Off / dead batteries -> OFF then on, replace 2 AA.
+- Battery symbol: replace batteries.
+- Voltage 0.0: leads missing/wrong jack, wrong dial, de-energized circuit.
+- OL on ohms: open circuit or >60 kOhm.
+- Amps 0.0: leads in, wire not clamped, several wires cancel, wire not centered, dial wrong.
+- Temp OL: probe missing / wrong polarity.
+- diSC: capacitor discharging.
+- Display frozen: HOLD active.
+
+7. SAFETY WARNINGS (from the manual)
+- Do not touch >30 V ac rms, 42 V ac peak, 60 V dc.
+- Do not measure current with test leads in the jacks.
+- Clamp one wire at a time for current.
+- De-energize and discharge capacitors before ohms, continuity, capacitance.
+- Never use HOLD on unknown potentials; test a known voltage first.
+- Inspect jaws, case, leads before each use; do not use if damaged.
+- Observe CAT ratings; use the protective cap in CAT III/IV.
+- Fingers behind finger guards; hold behind the tactile barrier.
+- Remove leads before opening the battery door; keep the door closed and locked.
+- Wear PPE around exposed live conductors. Have an approved technician repair the meter.
+
+8. NOTES ON THE SIMULATOR LOOK
+Visual styling (yellow clamp head, grey dial plate, white LCD backlight, jack layout) is an approximation made without direct visual access to the supplied photos.
+
+9. UPDATE NOTES
+- Manual tab opens Fluke-902FC-Manual.pdf (same folder) in a new browser tab.
+- Voltage lines: L1/A-L2/B, L2/B-L3/C, L1/A-L3/C, L1/A-GND, L2/B-GND, L3/C-GND (AC or DC per meter setting).
+- Amps lines: L1/A, L2/B, L3/C. Every feature has a "where were these readings taken" text box.
+- Excel export contains notes, all reading boxes, locations, meter state and the JSON text.
+- Backlight turns the LCD translucent light blue; unused segments stay hidden so readings remain clear.
