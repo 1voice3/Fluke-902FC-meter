@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A free, interactive HVAC meter training simulator.">
+    <title>HVAC Simulator Portal</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./assets/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="HVAC Simulator Portal home">
+        <span class="brand-mark" aria-hidden="true">HV</span>
+        <span>HVAC Simulator Portal</span>
+      </a>
+      <span class="header-note">Independent hands-on practice</span>
+    </header>
+    <main class="portal">
+      <section class="hero">
+        <p class="eyebrow">Practice before the panel</p>
+        <h1>Build confidence with interactive HVAC tools.</h1>
+        <p>Explore guided meter exercises designed for technicians and apprentices. These browser-based training aids run without a backend and are not service references.</p>
+      </section>
+      <section class="simulator-list" aria-labelledby="simulator-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Available simulator</p>
+            <h2 id="simulator-heading">Start practicing</h2>
+          </div>
+          <span class="availability"><span aria-hidden="true"></span> Ready to use</span>
+        </div>
+        <a class="simulator-card" href="./simulators/fluke-902fc/index.html">
+          <div class="card-icon" aria-hidden="true">VΩ</div>
+          <div class="card-copy">
+            <h3>HVAC clamp meter</h3>
+            <p>Practice voltage, current, resistance, continuity, capacitance, temperature, and flame-sensor measurements.</p>
+            <span class="card-link">Open simulator <span aria-hidden="true">→</span></span>
+          </div>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </a>
+      </section>
+      <aside class="safety-note">
+        <span class="safety-icon" aria-hidden="true">!</span>
+        <p><strong>Practice safely.</strong> Always follow the equipment manufacturer’s instructions and safe work practices. This portal does not replace either.</p>
+      </aside>
+    </main>
+    <footer class="site-footer">
+      <span>Independent training project</span>
+      <span>Designed for phones, tablets, and desktops</span>
+    </footer>
+  </body>
+</html>
